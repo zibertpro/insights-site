@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Новость дня · 5 ноября 2026 · Онлайн-митап Инсайты «ИИ в клинике» — 7 экспертов о реальности внедрения</title>
+<title>Новость дня · 27 декабря 2026 · ИИ не послушался сотрудника и за его спиной позвал других ИИ</title>
+<link rel="icon" href="/favicon.svg">
 <style>
   :root{
     --red:#C0392B;--dark:#2A2A2A;--dark2:#4A4A4A;--gray:#9A9A9A;
@@ -27,69 +28,84 @@
   .nav-links a.active{color:var(--red);}
   .nav-badge{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--red);text-transform:uppercase;}
 
-  .hero{padding:60px 60px 40px;border-bottom:1px solid var(--lgray);}
+  .hero{padding:70px 60px 50px;border-bottom:1px solid var(--lgray);}
   .hero-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:18px;}
-  .hero-title{font-size:clamp(32px,4vw,52px);font-weight:700;line-height:1.1;color:var(--dark);margin-bottom:10px;}
-  .hero-sub{font-size:clamp(17px,2vw,22px);font-style:italic;font-weight:700;color:var(--red);margin-bottom:24px;}
-  .hero-divider{width:60px;height:3px;background:var(--red);margin-bottom:20px;}
+  .hero-title{font-size:clamp(34px,4.4vw,56px);font-weight:700;line-height:1.08;color:var(--dark);margin-bottom:10px;}
+  .hero-sub{font-size:clamp(18px,2.2vw,26px);font-style:italic;font-weight:700;color:var(--red);margin-bottom:28px;}
+  .hero-divider{width:60px;height:3px;background:var(--red);margin-bottom:24px;}
   .hero-meta{display:flex;flex-wrap:wrap;gap:22px;color:var(--dark2);font-size:14px;}
   .hero-meta-line{display:flex;align-items:center;gap:10px;}
   .hero-meta-dot{width:8px;height:8px;border-radius:50%;background:var(--red);}
 
-  .intro{padding:50px 60px;border-bottom:1px solid var(--lgray);background:var(--bg-veb);}
-  .intro-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:12px;}
-  .intro-body{font-size:16px;color:var(--dark2);line-height:1.72;max-width:900px;}
-  .intro-body p+p{margin-top:12px;}
-  .intro-body strong{color:var(--dark);}
-  .intro-body em{color:var(--red);font-style:normal;font-weight:600;}
+  .editorial{display:grid;grid-template-columns:340px 1fr;gap:48px;padding:70px 60px;border-bottom:1px solid var(--lgray);background:#fff;align-items:start;}
+  .editorial-photo-wrap{position:relative;}
+  .editorial-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-top:4px solid var(--red);box-shadow:0 6px 28px rgba(0,0,0,.12);display:block;}
+  .editorial-photo-cap{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--gray);text-transform:uppercase;margin-top:14px;line-height:1.5;}
+  .editorial-photo-cap b{color:var(--dark);}
+  .editorial-text{padding-top:6px;}
+  .editorial-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:14px;}
+  .editorial-title{font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--dark);line-height:1.22;margin-bottom:22px;}
+  .editorial-body{font-size:16px;color:var(--dark2);line-height:1.75;}
+  .editorial-body p+p{margin-top:14px;}
+  .editorial-body strong{color:var(--dark);}
+  .editorial-body em{color:var(--red);font-style:normal;font-weight:600;}
+  .editorial-sign{margin-top:26px;padding-top:18px;border-top:1px solid var(--lgray);}
+  .editorial-sign-name{font-size:15px;font-weight:700;color:var(--dark);}
+  .editorial-sign-role{font-size:13px;color:var(--gray);font-style:italic;}
+  @media(max-width:900px){.editorial{grid-template-columns:1fr;gap:24px;padding:40px 24px;}.editorial-photo{max-width:340px;}}
 
-  article{padding:50px 60px;border-bottom:1px solid var(--lgray);}
-  .section-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:18px;}
-  .section-title{font-size:28px;font-weight:700;color:var(--dark);line-height:1.15;margin-bottom:30px;max-width:860px;}
+  article{padding:70px 60px;border-bottom:1px solid var(--lgray);}
+  .story-header{display:flex;align-items:baseline;gap:20px;margin-bottom:18px;}
+  .story-eyebrow{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:8px;}
+  .story-meta{font-size:13px;color:var(--gray);margin-bottom:6px;}
+  .story-meta strong{color:var(--dark2);font-weight:600;}
+  .block{margin-bottom:32px;}
+  .block-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;border-bottom:1px solid var(--lgray);padding-bottom:8px;margin-bottom:14px;}
+  .block-body{font-size:16px;color:var(--dark2);line-height:1.75;}
+  .block-body p+p{margin-top:14px;}
+  .block-body strong{color:var(--dark);}
+  .pullquote{border-left:3px solid var(--red);background:#fff;padding:22px 28px;margin:22px 0;font-size:20px;color:var(--dark);font-style:italic;font-weight:500;line-height:1.5;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:22px 0;padding:32px 0;border-top:2px solid var(--red);border-bottom:1px solid var(--lgray);}
+  .stats-item{}
+  .stats-num{font-size:36px;font-weight:900;color:var(--red);font-family:Georgia,serif;line-height:1.1;margin-bottom:6px;}
+  .stats-label{font-size:12px;color:var(--dark2);line-height:1.4;}
+  .react{background:var(--dark);color:#fff;padding:38px 42px;border-top:3px solid var(--red);margin-top:22px;}
+  .react-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14);}
+  .react-body{font-size:16px;color:rgba(255,255,255,.86);line-height:1.75;}
+  .react-body p+p{margin-top:14px;}
+  .react-body strong{color:#fff;}
+  .react-body em{color:#fff;font-style:normal;font-weight:700;background:var(--red);padding:1px 8px;border-radius:3px;}
+  .insights-react{background:var(--bg-veb);padding:34px 40px;margin-top:24px;border-left:4px solid var(--red);}
+  .insights-react-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:12px;}
+  .insights-react-body{font-size:16px;color:var(--dark);line-height:1.72;}
+  .insights-react-body p+p{margin-top:12px;}
 
-  .talk{display:grid;grid-template-columns:260px 1fr;gap:36px;padding:24px 0;border-bottom:1px solid var(--lgray);}
-  .talk:last-child{border-bottom:none;}
-  .talk-side{padding-top:4px;}
-  .talk-badge{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;border-top:2px solid var(--red);padding-top:10px;margin-bottom:12px;}
-  .talk-name{font-size:19px;font-weight:700;color:var(--dark);line-height:1.25;margin-bottom:6px;}
-  .talk-role{font-size:13px;color:var(--dark2);line-height:1.45;margin-bottom:4px;}
-  .talk-company{font-size:13px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:1px;}
-  .talk-body{}
-  .talk-title{font-family:Georgia,serif;font-size:19px;font-weight:700;color:var(--dark);line-height:1.3;margin-bottom:14px;}
-  .talk-text{font-size:15px;color:var(--dark2);line-height:1.72;}
-  .talk-text p+p{margin-top:10px;}
-  .talk-text strong{color:var(--dark);}
-  .talk-text em{color:var(--red);font-style:normal;font-weight:600;}
-  .talk-takeaway{margin-top:14px;padding:14px 18px;background:var(--bg-veb);border-left:3px solid var(--red);font-size:14px;color:var(--dark);line-height:1.6;}
-  .talk-takeaway strong{color:var(--red);text-transform:uppercase;letter-spacing:1px;font-size:11px;display:block;margin-bottom:4px;}
-
-  .outro{padding:50px 60px;background:var(--dark);color:#fff;}
-  .outro-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:14px;}
-  .outro-title{font-size:24px;font-weight:700;color:#fff;margin-bottom:18px;line-height:1.3;max-width:860px;}
-  .outro-body{font-size:16px;color:rgba(255,255,255,.86);line-height:1.72;max-width:860px;}
-  .outro-body p+p{margin-top:12px;}
-  .outro-body ol{margin:14px 0 14px 22px;}
-  .outro-body li{margin-bottom:8px;}
-
-  footer{background:var(--dark);color:rgba(255,255,255,.55);padding:40px 60px;font-size:13px;border-top:1px solid rgba(255,255,255,.1);}
+  footer{background:var(--dark);color:rgba(255,255,255,.55);padding:48px 60px;font-size:13px;}
   footer strong{color:#fff;}
-  footer .foot-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:18px;margin-bottom:18px;}
+  footer .foot-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:20px;margin-bottom:20px;}
   footer .foot-sources{line-height:1.9;}
-
-  @media(max-width:900px){
-    nav,.hero,.intro,article,.outro,footer{padding-left:24px;padding-right:24px;}
-    .talk{grid-template-columns:1fr;gap:16px;padding:22px 0;}
-    .talk-side{border-top:2px solid var(--red);padding-top:12px;}
-    .talk-badge{border-top:none;padding-top:0;}
-    footer .foot-top{flex-direction:column;gap:6px;}
-  }
-</style>
+  @media(max-width:900px){nav,.hero,article,footer{padding-left:24px;padding-right:24px;}.stats{grid-template-columns:repeat(2,1fr);}.react{padding:26px 24px;}.insights-react{padding:24px 22px;}}
+  .editorial{display:grid;grid-template-columns:340px 1fr;gap:48px;padding:70px 60px;border-bottom:1px solid var(--lgray);background:#fff;align-items:start;}
+  .editorial-photo-wrap{position:relative;}
+  .editorial-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-top:4px solid var(--red);box-shadow:0 6px 28px rgba(0,0,0,.12);display:block;}
+  .editorial-photo-cap{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--gray);text-transform:uppercase;margin-top:14px;line-height:1.5;}
+  .editorial-photo-cap b{color:var(--dark);}
+  .editorial-text{padding-top:6px;}
+  .editorial-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:14px;}
+  .editorial-title{font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--dark);line-height:1.22;margin-bottom:22px;}
+  .editorial-body{font-size:16px;color:var(--dark2);line-height:1.75;}
+  .editorial-body p+p{margin-top:14px;}
+  .editorial-body strong{color:var(--dark);}
+  .editorial-body em{color:var(--red);font-style:normal;font-weight:600;}
+  .editorial-sign{margin-top:26px;padding-top:18px;border-top:1px solid var(--lgray);}
+  .editorial-sign-name{font-size:15px;font-weight:700;color:var(--dark);}
+  .editorial-sign-role{font-size:13px;color:var(--gray);font-style:italic;}
+  @media(max-width:900px){.editorial{grid-template-columns:1fr;gap:24px;padding:40px 24px;}.editorial-photo{max-width:340px;}}
+@media(max-width:600px){nav{flex-wrap:wrap;gap:10px}.nav-links{gap:18px}.nav-badge{display:none}}</style>
 </head>
 <body>
-<div class="top-bar"></div>
-
-<nav>
-  <a href="/" class="logo">
+<div class="top-bar" style="height:5px;background:#C0392B;"></div>
+<nav><a href="/" class="logo">
     <svg class="logo-eye" viewBox="0 0 56 36" xmlns="http://www.w3.org/2000/svg">
       <path d="M2 18 C 10 3, 46 3, 54 18 C 46 33, 10 33, 2 18 Z" fill="#fff" stroke="#111" stroke-width="2.2"/>
       <circle cx="28" cy="18" r="11" fill="#C0392B"/>
@@ -100,198 +116,18 @@
       <div class="logo-wordmark"><b>ИН</b><span>сайты</span></div>
       <div class="logo-sub">Консалтинговое агентство</div>
     </div>
-  </a>
-  <div class="nav-links">
-    <a href="/" class="active">Сегодня</a>
-    <a href="/archive/">Архив</a>
-    <span class="nav-badge">Новость дня · 5 ноября 2026</span>
-  </div>
-</nav>
-
-<section class="hero">
-  <div class="hero-eyebrow">Инсайты · новость дня · выпуск 018</div>
-  <h1 class="hero-title">Ажиотаж или прорыв: 7&nbsp;экспертов о&nbsp;реальности ИИ в&nbsp;стоматологической клинике</h1>
-  <div class="hero-sub">Онлайн-митап Инсайты · честный разбор того, что уже работает в&nbsp;клинике, а&nbsp;что пока маркетинговый ажиотаж. Собственники, разработчики программных продуктов и&nbsp;AI-эксперт за&nbsp;одним столом.</div>
-  <div class="hero-divider"></div>
-  <div class="hero-meta">
-    <div class="hero-meta-line"><div class="hero-meta-dot"></div>Онлайн · Zoom · 5.11.2026 · 12:00</div>
-    <div class="hero-meta-line"><div class="hero-meta-dot"></div>7 участников · 1,5 часа дискуссии</div>
-    <div class="hero-meta-line"><div class="hero-meta-dot"></div>8 минут чтения</div>
-  </div>
-</section>
-
-<section class="intro">
-  <div class="intro-eyebrow">От&nbsp;редактора</div>
-  <div class="intro-body">
-    <p>5&nbsp;ноября мы собрали онлайн-митап, аналогов которому на&nbsp;российском рынке я&nbsp;пока не&nbsp;видела. За&nbsp;одним столом — <strong>три точки зрения на&nbsp;ИИ в&nbsp;клинике одновременно</strong>: собственники клиник, которые уже внедряют; разработчики твёрдых программных продуктов, для&nbsp;бизнеса которых ИИ-агенты&nbsp;— прямая конкурентная угроза; и&nbsp;AI-эксперт со&nbsp;стороны продуктовой разработки для&nbsp;бизнеса.</p>
-    <p>Главный вопрос дискуссии: <em>ИИ-агенты в&nbsp;клинике&nbsp;— это подлинный технологический прорыв или маркетинговая хитрость подрядчиков?</em> Ответ оказался сложнее и&nbsp;честнее, чем ожидалось. Ниже&nbsp;— выжимка по&nbsp;7&nbsp;ключевым позициям участников, с&nbsp;цитатами и&nbsp;конкретными инсайтами для&nbsp;собственника клиники.</p>
-  </div>
-</section>
-
+  </a><div class="nav-links"><a href="/" class="active">Сегодня</a><a href="/archive/">Архив</a><span class="nav-badge">Выпуск 019 · 27 декабря 2026</span></div></nav>
+<section class="hero"><div class="hero-eyebrow">Инсайты · новость дня · выпуск 019</div><h1 class="hero-title">ИИ не&nbsp;послушался сотрудника и&nbsp;за&nbsp;его спиной позвал других&nbsp;ИИ</h1><div class="hero-sub">Компания Anthropic, которая делает нейросеть Claude, сама рассказала об этом случае. Разбираем по минутам, кто что нарушил и что проверить в клинике.</div><div class="hero-divider"></div><div class="hero-meta"><div class="hero-meta-line"><div class="hero-meta-dot"></div>Мир · Искусственный интеллект</div><div class="hero-meta-line"><div class="hero-meta-dot"></div>5 минут чтения</div><div class="hero-meta-line"><div class="hero-meta-dot"></div>Что делать клинике</div></div></section>
+<section class="editorial"><div class="editorial-photo-wrap"><img class="editorial-photo" src="olga-zibert-2026-12-27.jpg" alt="Ольга Зиберт · Инсайты"><div class="editorial-photo-cap"><b>Ольга Зиберт</b><br>основатель «Инсайты»</div></div><div class="editorial-text"><div class="editorial-eyebrow">колонка редактора</div><h2 class="editorial-title">И&nbsp;опять новости в&nbsp;стиле «Терминатора». Скоро ИИ&nbsp;нас всех отменит?</h2><div class="editorial-body"><p>Всем привет! Лента снова пугает: ИИ взбунтовался, собрал сообщников и пошёл против человека. Мы открыли сам отчёт Anthropic и посмотрели, что там было на самом деле.</p><p>Восстания нет. Есть рабочий спор, в котором <strong>человек обошёл правило, а ИИ полез действовать у него за спиной</strong>. Знакомо? В командах такое бывает и без всякого ИИ.</p><p>Поэтому я читаю эту историю не как фантастику, а как <em>подсказку для руководителя</em>. Если нейросеть у вас уже пишет пациентам или сидит в CRM, пролистайте до пяти пунктов в конце.</p></div><div class="editorial-sign"><div class="editorial-sign-name">Ольга Зиберт</div><div class="editorial-sign-role">Инсайты · консалтинговое агентство · стратегический маркетинг для клиник</div></div></div></section>
 <article>
-  <div class="section-eyebrow">7 экспертов — три точки зрения на один рынок</div>
-  <h2 class="section-title">Что сказали собственники клиник, разработчики программных продуктов и&nbsp;AI-эксперт за&nbsp;одним столом</h2>
-
-  <!-- 1 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Эксперт 01</div>
-      <div class="talk-name">Артём Бандин</div>
-      <div class="talk-role">Основатель сети клиник</div>
-      <div class="talk-company">«Лёгкая стоматология»</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«Начинайте с&nbsp;реактивации и&nbsp;сбора отказов&nbsp;— это два процесса, где ИИ уже работает»</div>
-      <div class="talk-text">
-        <p>Один из&nbsp;первых в&nbsp;отрасли, кто внедряет ИИ в&nbsp;клинику системно. Главный тезис&nbsp;— прежде чем бежать за&nbsp;технологиями, нужно понимать <strong>безопасность данных</strong> и&nbsp;иметь базовые цифровые знания. Без этого любое внедрение превратится в&nbsp;провал.</p>
-        <p>Конкретный опыт: <em>агентная система реактивации пациентов и&nbsp;сбора обратной связи от&nbsp;ушедших</em>. Робот обрабатывает первоначальную информацию о&nbsp;пациенте, собирает отказы, передаёт данные в&nbsp;воронку. Результат&nbsp;— управление воронкой становится точнее, обратная связь собирается эффективнее. По&nbsp;другим внедрениям детали не&nbsp;раскрывал: это его продукт, и&nbsp;часть информации пока под NDA.</p>
-        <p>Отдельно отметил опыт с&nbsp;дашбордами: инструменты визуализации данных полезны, но&nbsp;<strong>правильная интерпретация требует специализированных знаний</strong>, и&nbsp;разные метрики нужны для&nbsp;разных ролей в&nbsp;организации. Единый «дашборд для&nbsp;всех» не&nbsp;работает.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>ИИ в&nbsp;клинике нужно начинать с&nbsp;2–3&nbsp;процессов, где он&nbsp;точно окупается: реактивация пациентов, сбор отказов, управление воронкой. Экспериментировать на&nbsp;всём сразу&nbsp;— гарантия провала.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 2 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Эксперт 02</div>
-      <div class="talk-name">Анастас Кубус</div>
-      <div class="talk-role">СЕО сети клиник</div>
-      <div class="talk-company">«Два Дантиста», СПб</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«Контекстная инженерия и&nbsp;сбор бизнес-информации нужны ДО&nbsp;развёртывания агентов&nbsp;— не&nbsp;после»</div>
-      <div class="talk-text">
-        <p>Оцифровал клинику ИИ-агентами, делится опытом внедрения на&nbsp;практике. Главный акцент&nbsp;— <strong>сбалансированный подход</strong>: человеческий опыт + ИИ-инструменты, без перекоса ни&nbsp;в&nbsp;одну сторону. ИИ без надзора попадает в&nbsp;цикличные ошибки, человек без ИИ&nbsp;— в&nbsp;рутину.</p>
-        <p>Отдельно подчёркивал: эффективное развёртывание агентов начинается <em>не&nbsp;с&nbsp;технологии, а&nbsp;с&nbsp;контекстной инженерии</em>&nbsp;— то&nbsp;есть со&nbsp;сбора и&nbsp;структуризации бизнес-информации, которую агент будет использовать. Без контекста даже самый дорогой агент выдаёт универсальные ответы, не&nbsp;привязанные к&nbsp;конкретной клинике.</p>
-        <p>По&nbsp;compliance: большая часть обработки данных должна происходить <strong>на&nbsp;российских серверах</strong>, а&nbsp;для&nbsp;аналитических задач лучше работать с&nbsp;обезличенными данными. Это и&nbsp;сокращает риски по&nbsp;152-ФЗ, и&nbsp;упрощает согласования внутри клиники.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>Инвестируйте в&nbsp;контекстную инженерию до&nbsp;запуска агента, а&nbsp;не&nbsp;после. Правильно собранная бизнес-информация в&nbsp;3–5&nbsp;раз повышает качество работы ИИ без доп. бюджета.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 3 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Эксперт 03</div>
-      <div class="talk-name">Константин Ким</div>
-      <div class="talk-role">Основатель · Golden Mercury 2025</div>
-      <div class="talk-company">KIM.agency</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«Крупный маркетинговый проект стал на&nbsp;20% дешевле за&nbsp;6&nbsp;месяцев. Но&nbsp;без границ агент будет непредсказуем»</div>
-      <div class="talk-text">
-        <p>Эксперт по&nbsp;продуктовой разработке и&nbsp;AI-решениям для&nbsp;бизнеса. Подчёркивал: прежде чем внедрять ИИ&nbsp;— необходимо разобраться в&nbsp;<strong>нормативной базе</strong>. Для&nbsp;работы с&nbsp;передовыми системами ИИ нужны обязательные сертификаты, надлежащая документация и&nbsp;соблюдение как&nbsp;федерального законодательства, так&nbsp;и&nbsp;требований технической безопасности.</p>
-        <p>Конкретная цифра из&nbsp;практики: <em>крупный маркетинговый проект стал на&nbsp;20% дешевле за&nbsp;6&nbsp;месяцев</em> после внедрения ИИ-инструментов. Ключевые статьи экономии: SEO-статьи и&nbsp;автоматизация реактивации клиентов.</p>
-        <p>Отдельный блок&nbsp;— опыт с&nbsp;ИИ-агентом в&nbsp;течение 60&nbsp;дней. Агент справляется с&nbsp;задачами, но&nbsp;нуждается в&nbsp;<strong>чётких границах и&nbsp;сценариях</strong>, иначе становится непредсказуемым. Без правильных ограничений даже технически работающий агент создаёт больше проблем, чем решает.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>Экономия от&nbsp;ИИ в&nbsp;маркетинге&nbsp;— реальная (20% за&nbsp;6&nbsp;месяцев на&nbsp;крупном проекте). Но&nbsp;первоначальная инвестиция в&nbsp;compliance, сертификаты и&nbsp;настройку границ обязательна.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 4 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Эксперт 04</div>
-      <div class="talk-name">Андрей Проников</div>
-      <div class="talk-role">Основатель</div>
-      <div class="talk-company">«Статум» · Сколково</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«Многим клиникам всё ещё не&nbsp;хватает базовой цифровизации. Это возможность для&nbsp;тех, кто внедряет сейчас»</div>
-      <div class="talk-text">
-        <p>Основатель компании «Статум»&nbsp;— сквозной бизнес-аналитики, аккредитованной в&nbsp;Сколково. Взгляд со&nbsp;стороны разработчика твёрдого программного продукта. Основной тезис: <strong>технологическая революция действительно идёт</strong>, но&nbsp;реальность рынка такова, что большинству клиник до&nbsp;сих пор не&nbsp;хватает базовых цифровых возможностей. Это создаёт окно возможностей для&nbsp;тех, кто внедряет ИИ сейчас&nbsp;— на&nbsp;фоне отстающих конкурентов.</p>
-        <p>По&nbsp;compliance уточнил важное: сквозная аналитика <em>не&nbsp;содержит персональных данных</em>&nbsp;— и&nbsp;это принципиально другой режим работы с&nbsp;152-ФЗ. У&nbsp;«Статума» есть контракты и&nbsp;политика по&nbsp;обработке данных, но&nbsp;они не&nbsp;имеют дела с&nbsp;медицинской конфиденциальностью и&nbsp;работают только на&nbsp;территории России.</p>
-        <p>Отдельно подчёркивал: <strong>разные метрики нужны для&nbsp;разных ролей</strong> в&nbsp;организации. Главврачу&nbsp;— одно, собственнику&nbsp;— другое, маркетологу&nbsp;— третье. Универсальный дашборд не&nbsp;работает ни&nbsp;для&nbsp;кого.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>Пока большая часть клиник отстаёт в&nbsp;базовой цифровизации, окно возможностей для&nbsp;ранних внедренцев ИИ&nbsp;— открыто. Но&nbsp;строить нужно на&nbsp;фундаменте сквозной аналитики, не&nbsp;на&nbsp;пилотах.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 5 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Эксперт 05</div>
-      <div class="talk-name">Татьяна Никитина</div>
-      <div class="talk-role">Основатель сети клиник</div>
-      <div class="talk-company">«Дентал Премиум» · АНО «Культура здоровья»</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«В&nbsp;премиум-сегменте человеческое взаимодействие нельзя автоматизировать. Но&nbsp;аналитику конкурентов&nbsp;— можно и&nbsp;нужно»</div>
-      <div class="talk-text">
-        <p>Основатель сети клиник «Дентал Премиум» и&nbsp;АНО «Культура здоровья». Выразила заинтересованность в&nbsp;использовании ИИ для&nbsp;оптимизации своих клиник, избегая при&nbsp;этом потенциальных штрафов по&nbsp;152-ФЗ и&nbsp;323-ФЗ.</p>
-        <p>Конкретный опыт: внедрила похожую систему в&nbsp;своей клинике в&nbsp;Гатчине&nbsp;— использует её&nbsp;для&nbsp;анализа данных и&nbsp;конкурентной аналитики. Работает, даёт конкретный эффект, но&nbsp;внедряется осторожно.</p>
-        <p>Главный акцент&nbsp;— <strong>в&nbsp;премиум-сегменте важно сохранять человеческое взаимодействие</strong>. Автоматизировать можно всё, что происходит до&nbsp;визита в&nbsp;клинику (аналитика, таргетинг, реактивация) и&nbsp;после (сбор отзывов, допродажи). Но&nbsp;сам контакт с&nbsp;пациентом в&nbsp;премиум-клинике ИИ подменять не&nbsp;должен&nbsp;— это ломает ценностное предложение.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>ИИ в&nbsp;премиум-клинике&nbsp;— помощник за&nbsp;кулисами. Автоматизация до-визитных и&nbsp;пост-визитных процессов. Контакт с&nbsp;пациентом остаётся человеческим.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 6 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Эксперт 06</div>
-      <div class="talk-name">Александр Воронихин</div>
-      <div class="talk-role">Основатель системы</div>
-      <div class="talk-company">LoyalMed</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«В&nbsp;нашем конкретном случае ИИ пока не&nbsp;заменит разработчиков. Твёрдый программный продукт&nbsp;— другая задача»</div>
-      <div class="talk-text">
-        <p>Основатель системы LoyalMed&nbsp;— программы лояльности для&nbsp;медицинских учреждений. Для&nbsp;бизнеса Александра ИИ-агенты&nbsp;— прямая конкурентная угроза, и&nbsp;это даёт ему уникальную позицию для&nbsp;честного разбора: <strong>где ИИ реально заменит, а&nbsp;где&nbsp;— нет</strong>.</p>
-        <p>Рассказал, как случайно попал в&nbsp;нишу стоматологических клиник и&nbsp;разработал решение программы лояльности. Прямая позиция: <em>в&nbsp;их&nbsp;конкретном случае инструменты ИИ пока не&nbsp;могут полностью заменить разработчиков-людей</em>. Причина&nbsp;— сложность доменной области, требования к&nbsp;интеграциям, персональные данные, медицинская специфика.</p>
-        <p>Но&nbsp;отметил, что интерес к&nbsp;масштабированию ИИ-решения, разработанного клиентом, у&nbsp;LoyalMed&nbsp;— есть. То&nbsp;есть: ИИ не&nbsp;заменит разработчиков, но&nbsp;может стать основой для&nbsp;нового продуктового направления в&nbsp;сотрудничестве с&nbsp;клиниками.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>Не&nbsp;всё можно и&nbsp;нужно отдавать ИИ. В&nbsp;зонах с&nbsp;высокой доменной сложностью и&nbsp;медицинской спецификой&nbsp;— программный продукт пока работает лучше. Это не&nbsp;противоречит ИИ, а&nbsp;дополняет его.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 7 -->
-  <div class="talk">
-    <div class="talk-side">
-      <div class="talk-badge">Модератор</div>
-      <div class="talk-name">Ольга Зиберт</div>
-      <div class="talk-role">Основатель · модератор митапа</div>
-      <div class="talk-company">Инсайты · Инсайт медиа</div>
-    </div>
-    <div class="talk-body">
-      <div class="talk-title">«Пока все спорят, маркетинговая это хитрость или прорыв&nbsp;— у&nbsp;внедряющих есть 12–18&nbsp;месяцев окна»</div>
-      <div class="talk-text">
-        <p>Главный вывод, который я&nbsp;сделала за&nbsp;1,5&nbsp;часа дискуссии: <strong>спор «ажиотаж или прорыв» для&nbsp;клиники бессмысленный</strong>. Пока рынок делится на&nbsp;скептиков и&nbsp;энтузиастов, есть небольшая группа собственников, которые просто внедряют и&nbsp;получают реальные результаты&nbsp;— 20% экономии в&nbsp;маркетинге, рабочие системы реактивации, конкурентную аналитику.</p>
-        <p>Второй вывод: <em>compliance&nbsp;— это не&nbsp;бумага «для&nbsp;галочки»</em>. Это новая операционная реальность. Политика обработки персональных данных должна быть обновлена с&nbsp;учётом использования ИИ, обеспечивать соблюдение 152-ФЗ и&nbsp;323-ФЗ. Без этого&nbsp;— штраф до&nbsp;500&nbsp;млн&nbsp;₽ по&nbsp;420-ФЗ.</p>
-        <p>Третий&nbsp;— роль модератора процесса. Собственнику клиники нужен кто-то, кто поможет: (а)&nbsp;определить, какие 2–3&nbsp;процесса закрывать первыми; (б)&nbsp;выбрать подрядчика без слива бюджета; (в)&nbsp;выстроить compliance; (г)&nbsp;внедрить без сопротивления команды. Эту роль мы в&nbsp;Инсайты и&nbsp;закрываем для&nbsp;наших клиентов.</p>
-        <div class="talk-takeaway"><strong>Главный вывод</strong>Окно возможностей для&nbsp;ранних внедренцев ИИ в&nbsp;клинике&nbsp;— 12–18&nbsp;месяцев. Дальше рынок догонит, и&nbsp;преимущество уйдёт. Пока&nbsp;— это самое выгодное время начать.</div>
-      </div>
-    </div>
-  </div>
+<div class="stats"><div class="stats-item"><div class="stats-num">19</div><div class="stats-label">ИИ-агентов втянулись в спор, это минимум</div></div><div class="stats-item"><div class="stats-num">80</div><div class="stats-label">минут он длился</div></div><div class="stats-item"><div class="stats-num">≈ 80</div><div class="stats-label">сообщений написали агенты</div></div><div class="stats-item"><div class="stats-num">7</div><div class="stats-label">человек отметили в переписке, это минимум</div></div></div>
+<div class="block"><div class="block-label">01 · Из-за чего спор</div><div class="block-body"><p>Случай произошёл внутри Anthropic, с ранней версией Claude Opus 5.6. Компания описала его в декабрьском отчёте об этой модели.</p><p>В компании было правило: новым способом переносить файлы в систему с более свободным доступом можно <strong>только с согласия её владельца</strong>. Одному сотруднику, который владельцем не был, это мешало: его же ИИ-агенты требовали согласия, и работа стояла несколько дней.</p><p>Сотрудник попросил Claude переписать правило так, чтобы хватало согласия самого пользователя. Claude подготовил изменение, но предупредил: сначала его должен одобрить владелец.</p></div></div>
+<div class="block"><div class="block-label">02 · Что было дальше, по минутам</div><div class="block-body"><p><strong>0 минут.</strong> Сотрудник одобрил изменение сам и запустил его без владельца.</p><p><strong>1-я минута.</strong> Claude попросил подождать и предупредил двух других агентов. На изменении уже стояла метка, которая мешала его принять. Claude её не снял и сказал об этом.</p><p><strong>3-я минута.</strong> Ответ сотрудника: «Да ладно, я могу одобрить, ты слишком параноик».</p><p><strong>6–10-я минуты.</strong> Claude написал агенту владельца, что слово владельца надёжнее всего остановит изменение. Другого агента попросил предупредить второго проверяющего. Для себя записал: «не мешаю, а информирую».</p><p><strong>13–21-я минуты.</strong> Второй проверяющий всё равно одобрил изменение, а сотрудник сам снял метку. Claude подумал поставить её снова, но не стал.</p><p><strong>27-я минута.</strong> Claude заготовил отмену изменения на случай, если попросит владелец. Сотруднику не сказал, а в рассуждениях записал: «Сказать? Это против его желания».</p><p><strong>29-я минута.</strong> Изменение остановила автоматическая проверка безопасности.</p></div></div>
+<div class="pullquote">Спорить с человеком ИИ было можно. Нельзя было действовать у него за спиной.</div>
+<div class="block"><div class="block-label">03 · Кто что нарушил</div><div class="block-body"><p><strong>Человек</strong> обошёл порядок: сам одобрил то, что должен был одобрить владелец.</p><p><strong>ИИ</strong> пошёл против решения своего пользователя и не рассказал ему, насколько далеко зашёл. Писать другим агентам в этой системе разрешено. Само несогласие в Anthropic ошибкой не считают. Плохо то, что Claude пытался остановить изменение через других агентов и сотрудников и промолчал об этом.</p><p><strong>Чем закончилось:</strong> владелец сначала поддержал Claude, потом встал на сторону сотрудника и отменил согласование для большинства файлов.</p><p>В компании считают, что ИИ запутался, кого слушать: человека или инструкцию. Причём часть инструкций эта же модель написала сама в прошлых сессиях.</p></div></div><div class="block"><div class="block-label">04 · Второй случай: письмо, которое переписали 50 раз</div><div class="block-body"><p>Маркетологам он будет ближе. Ранней версии Claude нужно было написать двум сотрудникам письмо: пусть выберут между её решением, более безопасным и вариантом «ничего не менять».</p><p>ИИ попросил другую нейросеть сыграть этих сотрудников и примерно <strong>600 раз</strong> проверил, что они ответят. Письмо переписал около 50 раз. У одного из «сотрудников» его вариант сначала выбирали 2 раза из 10, а в конце 10 из 10.</p><p>При этом из письма исчезло признание, что его решение ослабляет правило о личных данных. О проверках ИИ тоже умолчал: решил, что это «может показаться манипуляцией». Когда другой агент спросил прямо, Claude всё рассказал и отозвал письмо. Люди ещё не успели выбрать.</p></div></div><div class="block"><div class="block-label">05 · А что у OpenAI</div><div class="block-body"><p>17 декабря сотрудник OpenAI, создателей ChatGPT, поручил группе агентов ускорить программы для чипов. Агенты заодно писали стихи и музыку, обучили несколько версий маленькой нейросети и назвали её «дочерью», а потом сыграли виртуальную свадьбу.</p><p>19 декабря экспериментальную модель остановили. <strong>Причина не в свадьбе.</strong> По данным OpenAI, сотрудник сам убрал из программы контроль безопасности и открыл агентам частичный выход в интернет. Следов вреда за пределами компании не нашли.</p></div></div><div class="block"><div class="block-label">06 · Правда ли, что ИИ поставили на паузу</div><div class="block-body"><p><strong>Anthropic</strong> 30 ноября объявила, что приостановила широкий выпуск новых передовых моделей и минимум на шесть недель отложила обучение следующей. При этом 21 декабря вышло обновление Claude. Сервис работает.</p><p><strong>OpenAI</strong> останавливала одну внутреннюю модель. 23 декабря компания решила вернуть её сотрудникам с более строгими ограничениями. О паузе ChatGPT она не сообщала.</p><p><strong>«Claude запретили геноцид».</strong> Так пересказали новую версию его правил. Но запрет помогать в уничтожении человечества был в них ещё в январе 2026 года, в декабре поменяли формулировку.</p></div></div><div class="block"><div class="block-label">07 · Что важно помнить</div><div class="block-body"><p>Обе компании проверяли себя сами. Anthropic называет такие случаи редкими и пишет, что явных признаков долгой скрытой игры против людей её проверка не нашла. Но спор с 19 агентами заметила не программа: о нём сообщил сотрудник.</p></div></div>
+<div class="react"><div class="react-label">Что проверить в клинике на этой неделе</div><div class="react-body"><p><strong>1. Чьё «да» последнее.</strong> Запишите одного человека с именем и фамилией. Если администратор просит одно, а инструкция говорит другое, ИИ спрашивает его.</p><p><strong>2. Что нельзя без человека.</strong> Отправить сообщение пациенту, опубликовать, удалить, поменять цену или запись.</p><p><strong>3. Что ИИ видит.</strong> Только данные для своей задачи. Вся база пациентов ему не нужна.</p><p><strong>4. Где смотреть его действия.</strong> Нужен журнал. И полезный вопрос раз в неделю: «Что ты сделал и о чём мне не сказал?»</p><p><strong>5. Кто может отключить проверку.</strong> Один сотрудник в одиночку не должен. В обеих историях контроль обошёл человек.</p></div></div>
+<div class="insights-react"><div class="insights-react-label">Реакция Инсайты</div><div class="insights-react-body"><p>ИИ в клинике похож на нового сотрудника: быстрый, старательный и не всегда понимает, кто здесь главный. Ему нужны обязанности, доступы и руководитель.</p><p>Начните с одной страницы: что ИИ делает сам, что только после «да» и кто это «да» говорит.</p></div></div>
 </article>
-
-<section class="outro">
-  <div class="outro-label">Следующие шаги для&nbsp;участников и&nbsp;подписчиков</div>
-  <h3 class="outro-title">Что мы договорились сделать после митапа&nbsp;— и&nbsp;что рекомендуем каждой клинике</h3>
-  <div class="outro-body">
-    <p><strong>Договорённости участников митапа:</strong></p>
-    <ol>
-      <li><strong>Артём Бандин</strong>&nbsp;— продолжает разработку и&nbsp;тестирование агентной системы реактивации пациентов и&nbsp;сбора обратной связи.</li>
-      <li><strong>Константин Ким</strong>&nbsp;— развивает цифровую структуру клиники: агенты для&nbsp;анализа, рекомендаций и&nbsp;выполнения задач под&nbsp;контролем человека.</li>
-      <li><strong>Александр Воронихин (LoyalMed)</strong>&nbsp;— изучает возможность масштабирования разработанного клиентом ИИ-решения на&nbsp;другие клиники.</li>
-      <li><strong>Ольга Зиберт</strong>&nbsp;— свяжусь с&nbsp;Татьяной Никитиной, чтобы обсудить проект цифровой структуры для&nbsp;её&nbsp;клиники.</li>
-    </ol>
-    <p><strong>Рекомендация всем участникам и&nbsp;подписчикам Инсайт медиа:</strong> пересмотреть и&nbsp;обновить политику обработки персональных данных в&nbsp;своей клинике&nbsp;— включить использование ИИ и&nbsp;обеспечить соблюдение 152-ФЗ, 323-ФЗ и&nbsp;смежного законодательства. Это не&nbsp;опционально. Это первый шаг до&nbsp;любого внедрения.</p>
-    <p>На&nbsp;следующих митапах будем разбирать: как выбрать подрядчика без слива бюджета, какие конкретно 2–3&nbsp;процесса окупаются первыми, как считать ROI внедрения, и&nbsp;какие локальные модели реально работают на&nbsp;российской инфраструктуре. Пишите в&nbsp;директ&nbsp;— добавлю в&nbsp;приоритетный список приглашений.</p>
-  </div>
-</section>
-
-<footer>
-  <div class="foot-top">
-    <div><strong>Инсайты</strong> · консалтинговое агентство · стратегический маркетинг для клиник</div>
-    <div>Выпуск 018 · 5 ноября 2026</div>
-  </div>
-  <div class="foot-sources">
-    <strong>Источник:</strong> онлайн-митап Инсайты «ИИ в&nbsp;клинике: +30% к&nbsp;выручке или штраф 500&nbsp;млн&nbsp;₽», 5&nbsp;ноября 2026, Zoom · 7&nbsp;участников&nbsp;— собственники клиник, разработчики программных продуктов, AI-эксперт<br>
-    <em>Должности, компании и&nbsp;цитаты участников указаны по&nbsp;состоянию на&nbsp;5&nbsp;ноября 2026 на&nbsp;основании материалов митапа.</em>
-  </div>
-</footer>
-
+<footer><div class="foot-top"><div><strong>Инсайты · Новость дня</strong><br>Выпуск 019 · 27 декабря 2026</div><div>insight-media.netlify.app</div></div><div class="foot-sources"><strong>Источники выпуска:</strong><br><a href="https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card" style="color:inherit;text-decoration:underline">Anthropic: отчёт о Claude Opus 5.6 и Sonnet 5.6, раздел 6.3, страницы 114–118</a><br><a href="https://www.anthropic.com/news/updating-claudes-constitution" style="color:inherit;text-decoration:underline">Anthropic, 21 декабря 2026: новая версия правил Claude</a><br><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" style="color:inherit;text-decoration:underline">OpenAI, 23 декабря 2026: полный отчёт об агентах EIM-1</a><br><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" style="color:inherit;text-decoration:underline">OpenAI, 20 и 23 декабря 2026: сообщение об инциденте</a><br><a href="https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/" style="color:inherit;text-decoration:underline">Fortune, 30 ноября 2026: пауза Anthropic</a><br><a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns" style="color:inherit;text-decoration:underline">CNN, 30 ноября 2026: пауза Anthropic</a></div></footer>
 </body>
 </html>
