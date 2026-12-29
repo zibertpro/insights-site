@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новость дня · 29 декабря 2026 · Если заиграться с ИИ: у этого врача 22 лица и ни одного диплома</title>
+<link rel="icon" href="/favicon.svg">
+<style>
+  :root{
+    --red:#C0392B;--dark:#2A2A2A;--dark2:#4A4A4A;--gray:#9A9A9A;
+    --lgray:#E8E8E8;--bg-row:#F3F3F3;--bg-veb:#F9F9F9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI',Calibri,Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.55;}
+  a{color:var(--red);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .top-bar{height:5px;background:var(--red);}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 60px;border-bottom:1px solid var(--lgray);position:sticky;top:0;background:#fff;z-index:100;}
+  .logo{display:flex;align-items:center;gap:14px;}
+  .logo-eye{width:56px;height:36px;flex-shrink:0;}
+  .logo-word{display:flex;flex-direction:column;line-height:1;}
+  .logo-wordmark{font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1;color:#000;letter-spacing:-0.5px;}
+  .logo-wordmark b{font-weight:900;letter-spacing:-1px;}
+  .logo-wordmark span{font-weight:500;}
+  .logo-sub{font-size:9px;font-weight:600;letter-spacing:3px;color:var(--gray);text-transform:uppercase;margin-top:7px;}
+  .nav-links{display:flex;gap:28px;align-items:center;}
+  .nav-links a{font-size:14px;color:var(--dark2);font-weight:500;}
+  .nav-links a.active{color:var(--red);}
+  .nav-badge{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--red);text-transform:uppercase;}
+
+  .hero{padding:70px 60px 50px;border-bottom:1px solid var(--lgray);}
+  .hero-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:18px;}
+  .hero-title{font-size:clamp(34px,4.4vw,56px);font-weight:700;line-height:1.08;color:var(--dark);margin-bottom:10px;}
+  .hero-sub{font-size:clamp(18px,2.2vw,26px);font-style:italic;font-weight:700;color:var(--red);margin-bottom:28px;}
+  .hero-divider{width:60px;height:3px;background:var(--red);margin-bottom:24px;}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:22px;color:var(--dark2);font-size:14px;}
+  .hero-meta-line{display:flex;align-items:center;gap:10px;}
+  .hero-meta-dot{width:8px;height:8px;border-radius:50%;background:var(--red);}
+
+  .editorial{display:grid;grid-template-columns:340px 1fr;gap:48px;padding:70px 60px;border-bottom:1px solid var(--lgray);background:#fff;align-items:start;}
+  .editorial-photo-wrap{position:relative;}
+  .editorial-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-top:4px solid var(--red);box-shadow:0 6px 28px rgba(0,0,0,.12);display:block;}
+  .editorial-photo-cap{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--gray);text-transform:uppercase;margin-top:14px;line-height:1.5;}
+  .editorial-photo-cap b{color:var(--dark);}
+  .editorial-text{padding-top:6px;}
+  .editorial-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:14px;}
+  .editorial-title{font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--dark);line-height:1.22;margin-bottom:22px;}
+  .editorial-body{font-size:16px;color:var(--dark2);line-height:1.75;}
+  .editorial-body p+p{margin-top:14px;}
+  .editorial-body strong{color:var(--dark);}
+  .editorial-body em{color:var(--red);font-style:normal;font-weight:600;}
+  .editorial-sign{margin-top:26px;padding-top:18px;border-top:1px solid var(--lgray);}
+  .editorial-sign-name{font-size:15px;font-weight:700;color:var(--dark);}
+  .editorial-sign-role{font-size:13px;color:var(--gray);font-style:italic;}
+  @media(max-width:900px){.editorial{grid-template-columns:1fr;gap:24px;padding:40px 24px;}.editorial-photo{max-width:340px;}}
+
+  article{padding:70px 60px;border-bottom:1px solid var(--lgray);}
+  .story-header{display:flex;align-items:baseline;gap:20px;margin-bottom:18px;}
+  .story-eyebrow{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:8px;}
+  .story-meta{font-size:13px;color:var(--gray);margin-bottom:6px;}
+  .story-meta strong{color:var(--dark2);font-weight:600;}
+  .block{margin-bottom:32px;}
+  .block-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;border-bottom:1px solid var(--lgray);padding-bottom:8px;margin-bottom:14px;}
+  .block-body{font-size:16px;color:var(--dark2);line-height:1.75;}
+  .block-body p+p{margin-top:14px;}
+  .block-body strong{color:var(--dark);}
+  .pullquote{border-left:3px solid var(--red);background:#fff;padding:22px 28px;margin:22px 0;font-size:20px;color:var(--dark);font-style:italic;font-weight:500;line-height:1.5;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:22px 0;padding:32px 0;border-top:2px solid var(--red);border-bottom:1px solid var(--lgray);}
+  .stats-item{}
+  .stats-num{font-size:36px;font-weight:900;color:var(--red);font-family:Georgia,serif;line-height:1.1;margin-bottom:6px;}
+  .stats-label{font-size:12px;color:var(--dark2);line-height:1.4;}
+  .react{background:var(--dark);color:#fff;padding:38px 42px;border-top:3px solid var(--red);margin-top:22px;}
+  .react-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14);}
+  .react-body{font-size:16px;color:rgba(255,255,255,.86);line-height:1.75;}
+  .react-body p+p{margin-top:14px;}
+  .react-body strong{color:#fff;}
+  .react-body em{color:#fff;font-style:normal;font-weight:700;background:var(--red);padding:1px 8px;border-radius:3px;}
+  .insights-react{background:var(--bg-veb);padding:34px 40px;margin-top:24px;border-left:4px solid var(--red);}
+  .insights-react-label{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:12px;}
+  .insights-react-body{font-size:16px;color:var(--dark);line-height:1.72;}
+  .insights-react-body p+p{margin-top:12px;}
+
+  footer{background:var(--dark);color:rgba(255,255,255,.55);padding:48px 60px;font-size:13px;}
+  footer strong{color:#fff;}
+  footer .foot-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:20px;margin-bottom:20px;}
+  footer .foot-sources{line-height:1.9;}
+  @media(max-width:900px){nav,.hero,article,footer{padding-left:24px;padding-right:24px;}.stats{grid-template-columns:repeat(2,1fr);}.react{padding:26px 24px;}.insights-react{padding:24px 22px;}}
+  .editorial{display:grid;grid-template-columns:340px 1fr;gap:48px;padding:70px 60px;border-bottom:1px solid var(--lgray);background:#fff;align-items:start;}
+  .editorial-photo-wrap{position:relative;}
+  .editorial-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-top:4px solid var(--red);box-shadow:0 6px 28px rgba(0,0,0,.12);display:block;}
+  .editorial-photo-cap{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--gray);text-transform:uppercase;margin-top:14px;line-height:1.5;}
+  .editorial-photo-cap b{color:var(--dark);}
+  .editorial-text{padding-top:6px;}
+  .editorial-eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:14px;}
+  .editorial-title{font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--dark);line-height:1.22;margin-bottom:22px;}
+  .editorial-body{font-size:16px;color:var(--dark2);line-height:1.75;}
+  .editorial-body p+p{margin-top:14px;}
+  .editorial-body strong{color:var(--dark);}
+  .editorial-body em{color:var(--red);font-style:normal;font-weight:600;}
+  .editorial-sign{margin-top:26px;padding-top:18px;border-top:1px solid var(--lgray);}
+  .editorial-sign-name{font-size:15px;font-weight:700;color:var(--dark);}
+  .editorial-sign-role{font-size:13px;color:var(--gray);font-style:italic;}
+  @media(max-width:900px){.editorial{grid-template-columns:1fr;gap:24px;padding:40px 24px;}.editorial-photo{max-width:340px;}}
+@media(max-width:600px){nav{flex-wrap:wrap;gap:10px}.nav-links{gap:18px}.nav-badge{display:none}}</style>
+</head>
+<body>
+<div class="top-bar" style="height:5px;background:#C0392B;"></div>
+<nav><a href="/" class="logo">
+    <svg class="logo-eye" viewBox="0 0 56 36" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 18 C 10 3, 46 3, 54 18 C 46 33, 10 33, 2 18 Z" fill="#fff" stroke="#111" stroke-width="2.2"/>
+      <circle cx="28" cy="18" r="11" fill="#C0392B"/>
+      <circle cx="28" cy="18" r="4.5" fill="#1a1a1a"/>
+      <circle cx="31" cy="15" r="1.6" fill="#fff"/>
+    </svg>
+    <div class="logo-word">
+      <div class="logo-wordmark"><b>ИН</b><span>сайты</span></div>
+      <div class="logo-sub">Консалтинговое агентство</div>
+    </div>
+  </a><div class="nav-links"><a href="/" class="active">Сегодня</a><a href="/archive/">Архив</a><span class="nav-badge">Выпуск 020 · 29 декабря 2026</span></div></nav>
+<section class="hero"><div class="hero-eyebrow">Инсайты · новость дня · выпуск 020</div><h1 class="hero-title">Если заиграться с&nbsp;ИИ</h1><div class="hero-sub"><strong>У этого врача 22 лица. И&nbsp;ни&nbsp;одного диплома.</strong> Журналисты нашли в рекламе товаров для здоровья около 90 выдуманных «экспертов». Мы проверили, что показывают пациентам карточки 30 стоматологий Москвы.</div><div class="hero-divider"></div><div class="hero-meta"><div class="hero-meta-line"><div class="hero-meta-dot"></div>Мир и Россия · Реклама в медицине</div><div class="hero-meta-line"><div class="hero-meta-dot"></div>4 минуты чтения</div><div class="hero-meta-line"><div class="hero-meta-dot"></div>Что делать клинике</div></div></section>
+<section class="editorial"><div class="editorial-photo-wrap"><img class="editorial-photo" src="olga-zibert-2026-12-29.jpg" alt="Ольга Зиберт · Инсайты"><div class="editorial-photo-cap"><b>Ольга Зиберт</b><br>основатель «Инсайты»</div></div><div class="editorial-text"><div class="editorial-eyebrow">колонка редактора</div><h2 class="editorial-title">Улыбка на&nbsp;картинке красивая. А&nbsp;чья она?</h2><div class="editorial-body"><p>Друзья, история с выдуманными врачами кажется далёкой: Литва, миллионы показов, расследование. Но мы открыли карточки 30 стоматологий Москвы и увидели, что картинки, похожие на работу нейросети, улыбаются пациентам и у нас.</p><p>Врачей на сайтах никто не подменяет, у нас это зашквар. <strong>Подмена идёт тише</strong>: картинка к услуге, новость на картах, баннер в рекламе.</p><p>Откройте сегодня свою карточку глазами пациента. <em>Это десять минут</em>, а потом объясняться не придётся.</p></div><div class="editorial-sign"><div class="editorial-sign-name">Ольга Зиберт</div><div class="editorial-sign-role">Инсайты · консалтинговое агентство · стратегический маркетинг для клиник</div></div></div></section>
+<article>
+<div class="stats"><div class="stats-item"><div class="stats-num">30 000+</div><div class="stats-label">объявлений проверили журналисты из 7 стран</div></div><div class="stats-item"><div class="stats-num">≈ 90</div><div class="stats-label">выдуманных врачей, учёных и других «экспертов»</div></div><div class="stats-item"><div class="stats-num">400 млн</div><div class="stats-label">показов этой рекламы в Евросоюзе</div></div><div class="stats-item"><div class="stats-num">14 из 30</div><div class="stats-label">карточек стоматологий Москвы с картинками, похожими на работу нейросети</div></div></div>
+<div class="block"><div class="block-label">01 · Что произошло</div><div class="block-body"><p>Журналисты из семи стран проверили больше <strong>30 000 объявлений</strong> о товарах и приложениях для здоровья. Реклама связана с литовской группой Kilo, её выручка за 2025 год 404 млн €.</p><p>В объявлениях нашли около <strong>90 выдуманных врачей, учёных и других «экспертов»</strong>. Одного «доктора» показывали с 22 разными лицами. Имена настоящих врачей ставили без их ведома. Были в этой истории и лица, созданные нейросетью. Отзывы, по словам бывших сотрудников, покупали сотнями.</p><p>8 декабря в Литве начали расследование о возможном мошенничестве. Компания говорит, что часть рекламы делали подрядчики.</p></div></div>
+<div class="block"><div class="block-label">02 · А что у нас: проверили 30 карточек</div><div class="block-body"><p>25 декабря мы открыли на Яндекс Картах карточки 30 стоматологий Москвы, первых в поиске, и просмотрели 554 картинки. Фотографии в галерее почти у всех настоящие. Вопросы появились в разделах «Товары и услуги» и «Новости».</p><p><strong>У 14 клиник из 30</strong> есть картинки, очень похожие на работу нейросети. У восьми из них так выглядят улыбающиеся пациенты, у пяти ещё и врачи. А у трёх разных клиник стоят одни и те же 10 фотографий.</p><p>Мы оценивали на глаз, поэтому пишем «похожи». Названия клиник не публикуем: задача не пристыдить, а показать, где искать у себя.</p></div></div>
+<div class="pullquote">На сайтах клиник врачи настоящие, чужие лица ставить стыдно. Подмена идёт тише: через картинку к услуге, новость на картах и баннер в рекламе.</div>
+<div class="block"><div class="block-label">03 · Почему это важно</div><div class="block-body"><p>Клинику теперь ищут и через ответы ИИ. ИИ собирает ответ из разных сайтов и ссылается только на некоторые. Если у вас то же самое, что у сотни других, выбирать именно вас ему незачем. А ваш врач, ваш кабинет и ваши работы есть только у вас.</p><p><strong>Google прямо пишет</strong>: на присутствие в этих ответах сильнее всего влияет уникальный и полезный контент, а не то, что легко сделает нейросеть.</p><p>В инструкции Google для оценщиков сайтов свои фото и видео названы признаком высокой оригинальности. А выдуманный автор-эксперт с портретом от нейросети назван обманом. В рекомендациях для сайтов это ещё и сигнал низкого качества страницы.</p><p>Отдельного штрафа за нейрокартинку нет: в 2025 году это подтвердил Гэри Иллиес из Google. Но уникальности клинике она не добавит. Исследований, которые измерили бы влияние таких картинок на ответы ИИ, мы не нашли, для Алисы тоже.</p></div></div>
+<div class="react"><div class="react-label">Где проверить на этой неделе</div><div class="react-body"><p><strong>1. 2ГИС.</strong> Картинки из нейросети и графического редактора запрещены правилами площадки.</p><p><strong>2. Яндекс Карты.</strong> Прямого запрета в правилах мы не нашли, но пациент запомнит обман ожиданий. Откройте «Товары и услуги» и «Новости». Врачи, кабинеты и работы должны быть вашими.</p><p><strong>3. Реклама в Яндексе.</strong> Сервис сам предлагает картинки от нейросети. Посмотрите, кто улыбается в ваших объявлениях.</p><p><strong>4. Ретушь.</strong> Свет и фон поправить можно. Зубы, кожу и результат лечения нельзя.</p></div></div>
+<div class="insights-react"><div class="insights-react-label">Реакция Инсайты</div><div class="insights-react-body"><p>Нейросеть подходит для схемы, иконки или фона. Для лица врача, улыбки пациента и результата лечения она не подходит: там пациент ждёт правды.</p><p>Самый простой выход: один съёмочный день в клинике. Своими кадрами можно закрыть и услуги, и новости, и рекламу.</p></div></div>
+</article>
+<footer><div class="foot-top"><div><strong>Инсайты · Новость дня</strong><br>Выпуск 020 · 29 декабря 2026</div><div>insight-media.netlify.app</div></div><div class="foot-sources"><strong>Источники выпуска:</strong><br><a href="https://www.lrt.lt/en/news-in-english/19/3131181/lithuania-s-kilo-health-product-giant-misled-users-with-fake-claims-investigation" style="color:inherit;text-decoration:underline">LRT, 1 декабря 2026: расследование о Kilo</a><br><a href="https://ppc.land/lithuanias-kilo-faces-fraud-probe-over-ads-using-about-90-fake-doctors/" style="color:inherit;text-decoration:underline">PPC Land, 17 декабря 2026: начато расследование</a><br><a href="https://www.sostav.ru/publication/v-litve-nachali-rassledovanie-iz-za-reklamy-s-falshivymi-vrachami-89575.html" style="color:inherit;text-decoration:underline">Sostav, 17 декабря 2026: позиция компании</a><br><a href="https://developers.google.com/search/docs/appearance/ai-features" style="color:inherit;text-decoration:underline">Google: как попадать в ответы ИИ</a><br><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" style="color:inherit;text-decoration:underline">Google: полезный контент, обновлено 5 октября 2026</a><br><a href="https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf" style="color:inherit;text-decoration:underline">Google: инструкция для оценщиков, 10 декабря 2026</a><br><a href="https://www.digitalinformationworld.com/2025/08/google-addresses-impact-of-ai-generated.html" style="color:inherit;text-decoration:underline">Digital Information World, август 2025: Google о картинках от нейросети</a><br><a href="https://law.2gis.ru/informational-requirements" style="color:inherit;text-decoration:underline">2ГИС: требования к материалам, пункт 2.3</a><br><a href="https://yandex.ru/maps/" style="color:inherit;text-decoration:underline">Проверка «Инсайты»: карточки 30 стоматологий Москвы на Яндекс Картах, 25 декабря 2026, визуальная оценка</a></div></footer>
+</body>
+</html>
